@@ -1,0 +1,34 @@
+{
+  "villas": [
+    {
+      "name": "The Earth Villa",
+      "type": "4 Bedroom Sanctuary",
+      "image": "https://picsum.photos/seed/earth-villa/600/800",
+      "hint": "villa exterior nature"
+    },
+    {
+      "name": "The Sky Villa",
+      "type": "5 Bedroom Panoramic",
+      "image": "https://picsum.photos/seed/sky-villa/600/800",
+      "hint": "modern villa panoramic"
+    },
+    {
+      "name": "The Forest Villa",
+      "type": "3 Bedroom Hideaway",
+      "image": "https://picsum.photos/seed/forest-villa/600/800",
+      "hint": "cabin forest"
+    },
+    {
+      "name": "The Spring Villa",
+      "type": "4 Bedroom Waterside",
+      "image": "https://picsum.photos/seed/spring-villa/600/800",
+      "hint": "villa poolside"
+    },
+    {
+      "name": "The Sunbeam Villa",
+      "type": "5 Bedroom Sunrise View",
+      "image": "https://picsum.photos/seed/sunbeam-villa/600/800",
+      "hint": "villa sunrise"
+    }
+  ]
+}
